@@ -80,9 +80,14 @@ The first version had one map, one tower and ten waves. Most of what makes the g
 - **Upgrades**: Gunslingers and dynamite throwers turn into specialists, and every tower can be trained to three stars.
 - **An overworld**: A run is now a journey with 15 stops. You choose your way between battles, towns, camps and mysteries, and wanted gangs with their own bosses are harder but reward a permanent buff.
 - **Separate money**: At first, the gold in the vault was both your life and your money, so you simply bought everything in town. With nuggets as a currency of their own, shopping is a decision.
-- **A practice battle**: New players who had never played a tower defence game felt lost. A short, optional battle now shows them what to tap.
 
 ![The overworld with several paths between battles, towns and mysteries](./overworld.png "Choosing the next stop on the overworld")
+
+Other changes were about the user experience and not the rules:
+
+- **A tutorial**: New players who had never played a tower defence game felt lost. A short practice battle now shows them what to tap. It's optional, so nobody has to sit through it.
+- **Scoring**: A won run earns up to three stars, depending on how much gold the outlaws got away with. Three stars mean they got none. That's a reason to play again after the first win.
+- **Stats**: Every tower shows its damage, range and rate of fire, so upgrades are easier to compare. After a run, a summary shows how it went, including how many outlaws you stopped and which tower did the most damage.
 
 The maps grew from 1 to 13. When I asked for more, the spec for them started with an honest look at the existing ones: they differed more in their looks than in how you play them. So every new map had to ask for a different way of building. The Bayou has only eight spots, which makes you upgrade instead of build. Main Street is short, so there is little time. On Twin Forks, the outlaws come on two trails at once. The simulated players also helped here: they played many versions of the maps, and we picked layouts that were neither trivial nor impossible.
 
