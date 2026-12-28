@@ -17,4 +17,6 @@ export const formatDate = (date: Date) =>
     day: "numeric",
     month: "long",
     year: "numeric",
+    // The dates in front matter are in UTC. Without this, the day depends on where the site is built.
+    timeZone: "UTC",
   })
