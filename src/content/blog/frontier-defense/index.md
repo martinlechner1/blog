@@ -40,7 +40,7 @@ It didn't save us from the browser itself. On a Samsung phone, the map stayed bl
 
 ## AI players and the balance
 
-Balancing a game like this by hand is hard. A run is meant to take about an hour, and what you buy at the first stop may only matter at the last one. So I asked whether an AI could learn to play it. By now there are two of them.
+Balancing a game like this by hand is hard. A run takes about half an hour, and what you buy at the first stop may only matter at the last one. So I asked whether an AI could learn to play it. By now there are two of them.
 
 ### The first AI: trial and error
 
