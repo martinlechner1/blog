@@ -20,6 +20,7 @@ C40
 CNAME
 Comandante
 darkiri
+Defense
 dH
 doppio
 drawdown
@@ -59,6 +60,9 @@ nerding
 Neue
 Nim
 Odersky
+overworld
+pathing
+playtests
 r
 Raja
 Rao
