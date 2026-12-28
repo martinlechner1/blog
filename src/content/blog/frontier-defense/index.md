@@ -54,7 +54,7 @@ It consists of two small neural networks, one for the overworld and one for the 
 
 Nobody showed it a strategy. It learns by playing: at a decision, the game is copied, several options are played to the end, and the results become examples for the networks. This works because the simulation is fast and always gives the same result for the same choices.
 
-By today's standards, the networks are tiny. Together they have about 31,000 weights, and 400 lines of our own TypeScript are enough to run and train them, without a machine learning library or a graphics card. My PC did the training, mostly overnight. In the first hour, the AI didn't win a single test run. After four hours it won about half of them, and after 27 hours and hundreds of thousands of practice runs, it won **91 percent** of 1,000 runs on all 13 maps. The first AI won 67 percent of the same runs.
+By today's standards, the networks are tiny. Together they have about 31,000 weights, and 400 lines of our own TypeScript are enough to run and train them, without a machine learning library or a graphics card. A tiny Intel NUC did the training, mostly overnight. In the first hour, the AI didn't win a single test run. After four hours it won about half of them, and after 27 hours and hundreds of thousands of practice runs, it won **91 percent** of 1,000 runs on all 13 maps. The first AI won 67 percent of the same runs.
 
 ### What it says about the balance
 

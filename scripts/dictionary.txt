@@ -59,6 +59,7 @@ nameservers
 nerding
 Neue
 Nim
+NUC
 Odersky
 overworld
 pathing
