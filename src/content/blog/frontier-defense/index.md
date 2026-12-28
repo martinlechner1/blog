@@ -34,7 +34,7 @@ The other choices are just as boring, on purpose:
 - **Static files on GitHub Pages**, with a small service worker for playing offline. There are no accounts and no server.
 - **Content as data**: towers, outlaws, maps and prices are JSON files, which are validated when they are loaded. Changing the balance means changing a number.
 
-The decision that paid off the most is to keep the rules apart from the drawing. The simulation knows nothing about the browser. It advances in fixed steps of 1/60 of a second, and all randomness comes from a seed. The same seed and the same commands always lead to the same result. This makes the rules easy to test and the 4x speed safe. It also means that a computer can play whole battles without a screen, in a fraction of a second. The next section depends on that.
+The decision that paid off the most is to keep the rules apart from the drawing. The simulation knows nothing about the browser. It advances in fixed ticks of 1/60 of a second, and all randomness comes from a seed. The same seed and the same commands always lead to the same result. This makes the rules easy to test and the 4x speed safe. It also means that a computer can play whole battles without a screen, in a fraction of a second. The next section depends on that.
 
 It didn't save us from the browser itself. On a Samsung phone, the map stayed blank while all tests were green. The canvas stretched its container, which then asked for a larger canvas, on every single frame. Since then, [Playwright](https://playwright.dev) plays the finished game in Chromium and WebKit, at the sizes of several phones, before every release.
 
