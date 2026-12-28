@@ -17,6 +17,9 @@ const nav = [
   { href: "/books/", label: "Books" },
 ]
 const isActive = (href: string) => Astro.url.pathname.startsWith(href)
+
+// Netlify sets this. Views in the dev server and in deploy previews aren't real visits.
+const isLive = process.env.CONTEXT === "production"
 ---
 
 <!doctype html>
@@ -38,13 +41,17 @@ const isActive = (href: string) => Astro.url.pathname.startsWith(href)
     <meta property="og:description" content={description} />
     <meta property="og:url" content={canonical} />
     <meta name="twitter:card" content="summary" />
-    <!-- Cookieless page view counter, see /privacy/ -->
-    <script
-      is:inline
-      data-goatcounter="https://lechnerwork.goatcounter.com/count"
-      async
-      src="https://gc.zgo.at/count.js"
-    ></script>
+    <!-- Cookieless page view counter, see /privacy/. A fixed version, so that its content can be verified. -->
+    {isLive && (
+      <script
+        is:inline
+        data-goatcounter="https://lechnerwork.goatcounter.com/count"
+        async
+        src="https://gc.zgo.at/count.v5.js"
+        crossorigin="anonymous"
+        integrity="sha384-atnOLvQb9t+jTSipvd75X2yginT4PjVbqDdlJAmxMm+wYElFmeR6EmLP5bYeoRVQ"
+      />
+    )}
   </head>
   <body>
     <a class="skip" href="#main">
