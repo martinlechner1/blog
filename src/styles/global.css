@@ -285,6 +285,21 @@ hr {
   margin-top: 0.25rem;
 }
 
+.prose table {
+  width: 100%;
+  margin-block: 1.75rem;
+  border-collapse: collapse;
+  font-family: var(--font-sans);
+  font-size: 0.9375rem;
+}
+
+.prose th,
+.prose td {
+  padding: 0.5rem 0.75rem 0.5rem 0;
+  border-bottom: 1px solid var(--border);
+  text-align: left;
+}
+
 .prose blockquote {
   margin: 1.5rem 0;
   padding-left: 1.25rem;
